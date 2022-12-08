@@ -16,4 +16,4 @@ Here are some of the ideas I'm working on.
 
 ***
 
-Check out my CV:
+Check out my CV: [Ollie's CV] https://github.com/fledglinguist/ollie-designs/wiki/CV
